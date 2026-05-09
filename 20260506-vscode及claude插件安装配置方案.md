@@ -244,7 +244,7 @@ ccr code "返回ok即可"
     "background": "deepseek,deepseek-chat",
     "think": "deepseek,deepseek-reasoner",
     "longContext": "deepseek,deepseek-chat",
-    "longContextThreshold": 60000,
+    "longContextThreshold": 100000,
     "webSearch": "deepseek,deepseek-chat",
     "image": "laozhang.ai,claude-sonnet-4-6"
   }
@@ -258,7 +258,7 @@ ccr code "返回ok即可"
 | 普通对话 | deepseek-chat | 日常编码对话 |
 | 后台任务 | deepseek-chat | 自动任务（如自动补全、lint 修复） |
 | 深度思考 | deepseek-reasoner | 需要推理的复杂问题（对应 R1 模型） |
-| 长上下文 | deepseek-chat | 超过 60000 token 的对话 |
+| 长上下文 | deepseek-chat | 超过 100000 token 的对话 |
 | 看图 | laozhang.ai → claude-sonnet-4-6 | 多模态请求走中转 Claude |
 
 ### 5.3 Router 服务管理命令
