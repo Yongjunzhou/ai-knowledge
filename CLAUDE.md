@@ -16,6 +16,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ├── .claude/
 │   ├── settings.json             # Claude Code 项目级权限配置
 │   └── settings.local.json       # 本地覆写配置
+├── 20260509-git小白尝鲜指南.md      # Git 入门指南（含撤销、认证等实操内容）
 ├── 20260506-vscode及claude插件安装配置方案.md  # 主文档：VS Code + Claude Code 完整配置方案（含 CCR 历史配置）
 ├── mind.html                     # Markmap 思维导图导航页
 ├── a.md / ab.md                  # 项目文档导航模板（含 Mermaid 流程图）
